@@ -23,7 +23,7 @@ The `sort()` function dispatches packages to the correct stack based on their vo
 ### 1. Clone / open the project
 
 ```bash
-cd "Smart Technology"
+cd "challenge-smart-technologies"
 ```
 
 ### 2. Create a virtual environment (recommended)
@@ -75,7 +75,7 @@ print(sort(200, 10, 10, 25))     # REJECTED (bulky + heavy)
 ## 📁 Project Structure
 
 ```
-Smart Technology/
+challenge-smart-technologies/
 ├── main.py           # sort() function
 ├── test_main.py      # pytest test suite (22 tests)
 ├── requirements.txt  # pytest dependency
